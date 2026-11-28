@@ -1,22 +1,15 @@
 # snowf
-<p>
-	<a href="https://www.npmjs.com/package/snowf"><img src="https://img.shields.io/npm/v/snowf.svg" alt="Version"></a>
-	<a href="https://www.npmjs.com/package/snowf"><img src="https://img.shields.io/npm/dt/snowf.svg" alt="Downloads"></a>
-	<a href="https://www.npmjs.com/package/snowf"><img src="https://img.shields.io/npm/l/snowf.svg" alt="License"></a>
-</p>
 
 > Javascript snowflakes generator -- Let it snow on your page! ❄
 
-![](demo/preview.gif)
+![](./demo/preview.gif)
 
 * All modern browsers are supported (Tested in Chrome, Firefox, Opera, Safari, IE9+ and Edge).
 
 ### Install
 
-#### [npm](https://www.npmjs.com/package/snowf):
-
 ```bash
-npm install snowf --save
+npm install https://github.com/mkody/snowf.git#master --save
 ```
 
 ### Usage
@@ -24,7 +17,11 @@ npm install snowf --save
 Include snowf with script tag:
 
 ```html
+<!-- your local copy -->
 <script src="snowf.min.js"></script>
+
+<!-- or with a CDN -->
+<script src="https://cdn.jsdelivr.net/gh/mkody/snowf@HEAD/snowf.min.js"></script>
 ```
 
 Or use modules:
@@ -35,7 +32,6 @@ import snowf from 'snowf';
 
 // Commonjs
 var snowf = require('snowf');
-
 ```
 
 Simply init snowf like this:
@@ -100,4 +96,5 @@ snow.speed(2);
 
 snowf is open source and released under the MIT Licence.
 
-Copyright (c) 2017 Fuxy526
+Copyright (c) 2017 Fuxy526  
+Copyright (c) 2022 Fuxy526

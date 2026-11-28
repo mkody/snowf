@@ -31,7 +31,7 @@ gulp.task('build', function() {
 });
 
 gulp.task('watch', function() {
-	gulp.watch('demo/snowf.html', ['html']);
+	gulp.watch('demo/index.html', ['html']);
 	gulp.watch('snowf.js', ['script']);
 });
 
